@@ -5,6 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Create Account</title>
   <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .choice-field {
+      display: block;
+      min-width: 0;
+      margin: 0;
+    }
+
+    .choice-field legend {
+      float: none;
+      width: auto;
+      padding: 0;
+      margin-bottom: 4px;
+      color: #269b83;
+      font-weight: bold;
+    }
+
+    .options-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: nowrap;
+    }
+
+    .choice-field .option {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      white-space: nowrap;
+    }
+  </style>
 </head>
 <body>
   <div class="page">
@@ -48,35 +79,39 @@
 
         <div class="two-columns">
           <fieldset class="field choice-field">
-            <legend>Gender</legend>
-            <label class="option">
-              <input type="radio" name="gender" value="male">
-              Male
-            </label>
-            <label class="option">
-              <input type="radio" name="gender" value="female">
-              Female
-            </label>
+            <legend>Gender:</legend>
+            <div class="options-row">
+              <label class="option">
+                <input type="radio" name="gender" value="male">
+                Male
+              </label>
+              <label class="option">
+                <input type="radio" name="gender" value="female">
+                Female
+              </label>
+            </div>
           </fieldset>
 
           <fieldset class="field choice-field">
             <legend>Hobbies</legend>
-            <label class="option">
-              <input type="checkbox" name="hobbies" value="music">
-              Music
-            </label>
-            <label class="option">
-              <input type="checkbox" name="hobbies" value="sports">
-              Sports
-            </label>
-            <label class="option">
-              <input type="checkbox" name="hobbies" value="travel">
-              Travel
-            </label>
-            <label class="option">
-              <input type="checkbox" name="hobbies" value="movies">
-              Movies
-            </label>
+            <div class="options-row">
+              <label class="option">
+                <input type="checkbox" name="hobbies" value="music">
+                Music
+              </label>
+              <label class="option">
+                <input type="checkbox" name="hobbies" value="sports">
+                Sports
+              </label>
+              <label class="option">
+                <input type="checkbox" name="hobbies" value="travel">
+                Travel
+              </label>
+              <label class="option">
+                <input type="checkbox" name="hobbies" value="movies">
+                Movies
+              </label>
+            </div>
           </fieldset>
         </div>
 
