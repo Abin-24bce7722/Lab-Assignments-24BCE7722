@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <form class="account-form">
+      <h1>Create Account</h1>
+
+      <div class="form-content">
+        <div class="two-columns">
+          <div class="field">
+            <label for="first-name">First name <span>*</span></label>
+            <input id="first-name" name="firstName" type="text"
+                   placeholder="Enter your first name" required>
+          </div>
+
+          <div class="field">
+            <label for="last-name">Last name</label>
+            <input id="last-name" name="lastName" type="text"
+                   placeholder="Enter your last name">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email <span>*</span></label>
+          <input id="email" name="email" type="email"
+                 placeholder="Enter your email" required>
+        </div>
+
+        <div class="two-columns">
+          <div class="field">
+            <label for="password">Password <span>*</span></label>
+            <input id="password" name="password" type="password"
+                   placeholder="Enter your password" required>
+          </div>
+
+          <div class="field">
+            <label for="confirm-password">Confirm Password <span>*</span></label>
+            <input id="confirm-password" name="confirmPassword" type="password"
+                   placeholder="Enter your password again" required>
+          </div>
+        </div>
+
+        <div class="two-columns">
+          <fieldset class="field choice-field">
+            <legend>Gender</legend>
+            <label class="option">
+              <input type="radio" name="gender" value="male">
+              Male
+            </label>
+            <label class="option">
+              <input type="radio" name="gender" value="female">
+              Female
+            </label>
+          </fieldset>
+
+          <fieldset class="field choice-field">
+            <legend>Hobbies</legend>
+            <label class="option">
+              <input type="checkbox" name="hobbies" value="music">
+              Music
+            </label>
+            <label class="option">
+              <input type="checkbox" name="hobbies" value="sports">
+              Sports
+            </label>
+            <label class="option">
+              <input type="checkbox" name="hobbies" value="travel">
+              Travel
+            </label>
+            <label class="option">
+              <input type="checkbox" name="hobbies" value="movies">
+              Movies
+            </label>
+          </fieldset>
+        </div>
+
+        <div class="two-columns">
+          <div class="field">
+            <label for="income-source">Source of Income</label>
+            <select id="income-source" name="incomeSource">
+              <option>Employed</option>
+              <option>Self-employed</option>
+              <option>Student</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="income">Income</label>
+            <div class="range-row">
+              <input id="income" name="income" type="range"
+                     min="0" max="100000" value="50000">
+              <output id="income-value">50K</output>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-columns">
+          <div class="field">
+            <label for="profile-picture">Upload Profile Picture</label>
+            <input id="profile-picture" name="profilePicture" type="file"
+                   accept="image/*">
+          </div>
+
+          <div class="field">
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" min="1" max="120" value="18">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="bio">Bio</label>
+          <textarea id="bio" name="bio" rows="4"></textarea>
+        </div>
+      </div>
+
+      <div class="form-footer">
+        <button type="submit">Create</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const income = document.getElementById("income");
+    const incomeValue = document.getElementById("income-value");
+
+    income.addEventListener("input", () => {
+      incomeValue.textContent = `${Math.round(income.value / 1000)}K`;
+    });
+  </script>
+</body>
+</html>
